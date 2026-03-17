@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "kiran patil",
+      "age": "32",
+      "email": "kiran@test.com",
+      "id": "f3b3"
+    },
+    {
+      "name": "meera iyer",
+      "age": "25",
+      "email": "meera@test.com",
+      "id": "faac"
+    },
+    {
+      "id": "ed81",
+      "name": "Jahnavi Karanth",
+      "age": 21,
+      "email": "jahnavi4114@gmail.com"
+    },
+    {
+      "id": "d5e8",
+      "name": "Jahnavi Karanth",
+      "age": 21,
+      "email": "jahnavi4114@gmail.com"
+    },
+    {
+      "id": "49b3",
+      "name": "pleeeeeeem",
+      "age": 16,
+      "email": "premsallluuu@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
